@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://salsa.debian.org/iso-codes-team/iso-codes"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "iso-codes",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "iso-codes"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.20.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "42d25456b34ac5f286c4def6016eee813a8f3a336bdf336b72f92f5ff2da82f1"
+        }
+      ],
+      "purl": "pkg:rpm/iso-codes@4.20.1-1",
+      "type": "library",
+      "version": "4.20.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2d7d9f6084ab9ce6c534ce71a3dd5144b6e474f3c97616459a88f73f44a64bff"
+        }
+      ],
+      "name": "iso-codes-v4.20.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "iso-codes-v4.20.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://salsa.debian.org/iso-codes-team/iso-codes"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "iso-codes",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "iso-codes"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.20.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "42d25456b34ac5f286c4def6016eee813a8f3a336bdf336b72f92f5ff2da82f1"
+        }
+      ],
+      "purl": "pkg:rpm/iso-codes@4.20.1-1",
+      "type": "library",
+      "version": "4.20.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

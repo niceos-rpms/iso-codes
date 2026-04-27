@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:iso-codes:iso-codes:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gettext",
+      "make",
+      "python3"
+    ],
+    "Requires": [
+      "iso-codes = 4.20.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/iso-codes@4.20.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "42d25456b34ac5f286c4def6016eee813a8f3a336bdf336b72f92f5ff2da82f1",
+  "metadata_format": 2,
+  "package_dir": "iso-codes",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/iso-codes.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "iso-codes-v4.20.1.tar.gz",
+        "gost12": "ea5796a2678f6872533baf6da9d996f639f211d66afe05ee58123e9c3324160f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "iso-codes-v4.20.1.tar.gz",
+        "remote_url": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz",
+        "sha256": "2d7d9f6084ab9ce6c534ce71a3dd5144b6e474f3c97616459a88f73f44a64bff",
+        "size": 16408049,
+        "token": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz",
+        "wanted": "iso-codes-v4.20.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.20.1-1",
+    "gost12": "44249b600d8a7e73e0776bea179a7b904a8938d8c80b3b85262eef9a20e323b7",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "iso-codes",
+    "preprocessed_sha256": "8c910ff7b4081b787addf40d8695b18f115c7f90b6325c4d539dd2d51100f269",
+    "release": "1",
+    "sha256": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff",
+    "summary": "A set of ISO standard codes for use in software",
+    "url": "https://salsa.debian.org/iso-codes-team/iso-codes",
+    "version": "4.20.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "salsa.debian.org"
+    ]
+  }
+}

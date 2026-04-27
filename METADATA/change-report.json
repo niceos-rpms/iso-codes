@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "iso-codes",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.20.1-1",
+        "old": "4.20.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "iso-codes",
+        "old": "iso-codes"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.20.1",
+        "old": "4.20.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "iso-codes-v4.20.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff",
+      "exists_in_core": true,
+      "new_sha256": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff",
+      "old_lock_sha256": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff"
+    },
+    "spec_file": "iso-codes.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "iso-codes",
+  "run_id": "20260427T175349Z"
+}

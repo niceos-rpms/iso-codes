@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "iso-codes-v4.20.1.tar.gz",
+      "gost12": "ea5796a2678f6872533baf6da9d996f639f211d66afe05ee58123e9c3324160f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "iso-codes-v4.20.1.tar.gz",
+      "remote_url": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz",
+      "sha256": "2d7d9f6084ab9ce6c534ce71a3dd5144b6e474f3c97616459a88f73f44a64bff",
+      "size": 16408049,
+      "token": "https://salsa.debian.org/iso-codes-team/iso-codes/-/archive/v4.20.1/iso-codes-v4.20.1.tar.gz",
+      "wanted": "iso-codes-v4.20.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "iso-codes",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.20.1-1",
+    "name": "iso-codes",
+    "release": "1",
+    "version": "4.20.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "iso-codes.spec",
+    "gost12": "44249b600d8a7e73e0776bea179a7b904a8938d8c80b3b85262eef9a20e323b7",
+    "preprocessed_sha256": "8c910ff7b4081b787addf40d8695b18f115c7f90b6325c4d539dd2d51100f269",
+    "sha256": "06569ca6e2335c23e7278173042c0411ccebcfc8701cc08149cf1065521c50ff"
+  }
+}
